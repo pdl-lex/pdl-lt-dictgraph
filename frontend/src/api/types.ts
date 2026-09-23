@@ -131,6 +131,10 @@ export interface SearchHit extends ArticleSummary {
 
 export interface IndexStatus {
   configured: boolean;
+  /** Live geprüft; null = nicht geprüft (kein Zugang eingerichtet). */
+  reachable: boolean | null;
+  tl0_available: boolean | null;
+  db_error: string | null;
   built: boolean;
   build_id: number | null;
   finished_at: string | null;

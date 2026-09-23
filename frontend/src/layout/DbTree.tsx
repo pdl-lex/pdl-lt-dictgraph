@@ -68,8 +68,25 @@ export function DbTree({ onChange }: { onChange: (selection: DbSelection, count:
   const [selArticles, setSelArticles] = useState<Set<string>>(new Set());
 
   useEffect(() => {
-    api.dbTree()
+    // Erst der Live-Status: Nur er unterscheidet „nicht erreichbar" von
+    // „erreicht, aber keine TL0-Daten" — der Baum selbst kommt aus dem
+    // Index-Cache und wüsste davon nichts.
+    api.dbStatus()
+      .then((status) => {
+        const blocked = !status.configured ? t.dbNotConfigured
+          : status.reachable === false ? `${t.dbUnreachable} ${status.db_error ?? ''}`
+            : status.db_error ? `${t.dbQueryFailed} ${status.db_error}`
+              : status.tl0_available === false ? t.dbNoTl0Found
+                : null;
+        if (blocked) {
+          setTree([]);
+          setMessage({ tone: status.tl0_available === false ? 'warn' : 'err', text: blocked.trim() });
+          return null;
+        }
+        return api.dbTree();
+      })
       .then((data) => {
+        if (!data) return;
         setTree(data);
         if (data.length === 0) setMessage({ tone: 'warn', text: t.dbNoResources });
         else if (data.every((r) => r.tl0_count === 0)) setMessage({ tone: 'warn', text: t.dbNoTl0 });

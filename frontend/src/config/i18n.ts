@@ -60,6 +60,10 @@ export interface Translations {
 
   // Datenbank
   dbNotConfigured: string;
+  dbUnreachable: string;
+  dbQueryFailed: string;
+  dbNoTl0Found: string;
+  dbReached: string;
   dbNotBuilt: string;
   dbNoResources: string;
   dbNoTl0: string;
@@ -195,7 +199,11 @@ const de: Translations = {
   loading: 'Lädt …',
   continue_: 'Weiter',
 
-  dbNotConfigured: 'Kein Datenbankzugang eingerichtet.',
+  dbNotConfigured: 'Kein Datenbankzugang eingerichtet (.env: WBDB_READER_USER / WBDB_READER_PASSWORD).',
+  dbUnreachable: 'Keine Verbindung zur Datenbank.',
+  dbQueryFailed: 'Datenbank erreicht, aber die Abfrage ist gescheitert.',
+  dbNoTl0Found: 'Datenbank erreicht. Es wurden keine Daten im TEI Lex-0-Format gefunden.',
+  dbReached: 'Datenbank erreicht',
   dbNotBuilt: 'Noch kein Artikelindex aufgebaut. Im Repository: tools/reindex.py.',
   dbNoResources: 'Keine Wörterbücher freigegeben.',
   dbNoTl0: 'Für diesen Bestand gibt es noch keine TEI-Lex-0-Ableitungen — daraus lässt '
@@ -330,7 +338,11 @@ const en: Translations = {
   loading: 'Loading …',
   continue_: 'Continue',
 
-  dbNotConfigured: 'No database access configured.',
+  dbNotConfigured: 'No database access configured (.env: WBDB_READER_USER / WBDB_READER_PASSWORD).',
+  dbUnreachable: 'No connection to the database.',
+  dbQueryFailed: 'Database reached, but the query failed.',
+  dbNoTl0Found: 'Database reached. No data in TEI Lex-0 format was found.',
+  dbReached: 'Database reached',
   dbNotBuilt: 'No article index built yet. In the repository: tools/reindex.py.',
   dbNoResources: 'No dictionaries released.',
   dbNoTl0: 'This holding has no TEI Lex-0 derivatives yet — no graph can be drawn from it. '

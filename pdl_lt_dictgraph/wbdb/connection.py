@@ -64,6 +64,20 @@ def verbindung() -> psycopg.Connection:
     return psycopg.connect(**_conninfo())
 
 
+def pruefverbindung(timeout_s: int = 5) -> psycopg.Connection:
+    """Eine Verbindung am Pool vorbei, mit kurzem Timeout — nur für die
+    Erreichbarkeitsprüfung. Der Pool wartet bei unerreichbarer Datenbank
+    30 s auf eine Verbindung; so lange darf die Statusanzeige nicht hängen."""
+    return psycopg.connect(**_conninfo(), connect_timeout=timeout_s)
+
+
+def ziel() -> str:
+    """host:port/db — für Meldungen, damit sichtbar ist, *welche* Datenbank
+    nicht erreicht wurde."""
+    info = _conninfo()
+    return f"{info['host']}:{info['port']}/{info['dbname']}"
+
+
 @contextmanager
 def als(conn: psycopg.Connection, principal: str | None = None) -> Iterator[psycopg.Connection]:
     """Eine Transaktion, die für genau diesen Principal läuft.

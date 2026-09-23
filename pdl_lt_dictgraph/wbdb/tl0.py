@@ -16,8 +16,10 @@ from __future__ import annotations
 
 from collections.abc import Callable, Iterable
 
+import psycopg
+
 from ..core import data
-from .connection import als, verbindung
+from .connection import als, pruefverbindung, verbindung, ziel
 
 # Ein vorkombinierter Schlüssel statt zweier paralleler Arrays. Gemessen an
 # echten Daten (5000 Artikel, eine Ressource): Der Zwei-Spalten-Join wählte
@@ -119,6 +121,33 @@ def load_article(resource_id: str, source_path: str, *, principal: str | None = 
     if row is None:
         raise FileNotFoundError(source_path)
     return bytes(row[3]).decode("utf-8", errors="replace")
+
+
+def probe(principal: str | None = None) -> dict:
+    """Live prüfen, ob die Datenbank erreichbar ist und TL0-Daten zeigt.
+
+    Unabhängig vom Index-Cache: Ohne Reindex hieße es sonst nur „kein Index",
+    und niemand wüsste, ob die Datenbank überhaupt antwortet.
+
+    `reachable=False` heißt: keine Verbindung (Host, Port, Passwort).
+    `reachable=True` mit `error` heißt: verbunden, aber die Abfrage scheitert
+    (fehlendes Schema, fehlende Mitgliedschaft in `wbdb_reader`).
+    `tl0_available=False` heißt: verbunden, Principal gesetzt, und trotzdem
+    kein einziges TL0-Derivat sichtbar.
+    """
+    try:
+        conn = pruefverbindung()
+    except psycopg.Error as e:
+        return {"reachable": False, "tl0_available": None,
+                "error": f"{ziel()}: {str(e).strip()}"}
+    try:
+        with conn, als(conn, principal) as c:
+            row = c.execute(
+                "SELECT EXISTS (SELECT 1 FROM source.article a JOIN source.derivative d "
+                "ON d.source_sha256 = a.content_sha256 AND d.form = 'tl0')").fetchone()
+    except psycopg.Error as e:
+        return {"reachable": True, "tl0_available": None, "error": str(e).strip()}
+    return {"reachable": True, "tl0_available": bool(row[0]), "error": None}
 
 
 def resource_labels(principal: str | None = None) -> dict[str, str]:

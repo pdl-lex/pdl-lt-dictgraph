@@ -75,8 +75,13 @@ export function StatusBar() {
         </Item>
       )}
 
-      <Item title={db?.configured ? undefined : t.dbNotConfigured}>
-        <Dot tone={!db?.configured ? 'off' : db.built ? (db.tl0_count > 0 ? 'ok' : 'warn') : 'warn'} />
+      <Item title={!db?.configured ? t.dbNotConfigured
+        : db.reachable === false ? `${t.dbUnreachable} ${db.db_error ?? ''}`
+          : db.db_error ? `${t.dbQueryFailed} ${db.db_error}`
+            : db.tl0_available === false ? t.dbNoTl0Found
+              : `${t.dbReached}${db.built ? '' : ` · ${t.dbNotBuilt}`}`}>
+        <Dot tone={!db?.configured || db.reachable === false ? 'off'
+          : db.built && db.tl0_count > 0 && !db.db_error ? 'ok' : 'warn'} />
         TL0: {db?.built ? `${n(db.tl0_count)} / ${n(db.article_count)}` : '–'}
       </Item>
 

@@ -56,9 +56,17 @@ class SearchHit(ArticleSummary):
 
 
 class IndexStatus(BaseModel):
-    """Drei unterscheidbare Zustände, damit ein leerer Baum erklärbar ist."""
+    """Unterscheidbare Zustände, damit ein leerer Baum erklärbar ist:
+    nicht eingerichtet → nicht erreichbar → erreicht, aber keine TL0-Daten →
+    kein Index → bereit.
+
+    `reachable`/`tl0_available` kommen aus einer **Live**-Prüfung, nicht aus
+    dem Index-Cache; `None` heißt „nicht geprüft" (nicht eingerichtet)."""
 
     configured: bool
+    reachable: bool | None = None
+    tl0_available: bool | None = None
+    db_error: str | None = None
     built: bool
     build_id: int | None = None
     finished_at: str | None = None
@@ -93,11 +101,14 @@ def status() -> IndexStatus:
     beschriften können, bevor irgendetwas eingerichtet ist."""
     if not wbdb_connection.configured():
         return IndexStatus(configured=False, built=False)
+    live = tl0.probe(_principal())
+    probed = dict(reachable=live["reachable"], tl0_available=live["tl0_available"],
+                  db_error=live["error"])
     raw = index_store.get_status()
     if raw is None:
-        return IndexStatus(configured=True, built=False)
+        return IndexStatus(configured=True, built=False, **probed)
     return IndexStatus(
-        configured=True, built=raw["status"] == "ok", build_id=raw["build_id"],
+        configured=True, **probed, built=raw["status"] == "ok", build_id=raw["build_id"],
         finished_at=raw["finished_at"], article_count=raw["article_count"],
         tl0_count=raw["tl0_count"], relation_article_count=raw["relation_article_count"],
         error=raw["error"],
