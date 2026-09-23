@@ -1,1 +1,17 @@
+# Node
 node_modules
+dist
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+
+# Geheimnisse
+.env
+
+# Persistenter Zustand: Upload-Sessions, Graph-Katalog, SQLite-Index-Cache.
+# Der Startbestand des Katalogs liegt in seed_graphs/ und wird beim ersten
+# Start hierher kopiert.
+data/

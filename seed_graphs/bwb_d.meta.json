@@ -1,0 +1,23 @@
+{
+  "id": "bwb_d",
+  "title": "Bayerisches Wörterbuch – Buchstabe D",
+  "source_kind": "seed",
+  "node_count": 2674,
+  "edge_count": 2608,
+  "edge_counts_by_type": {
+    "compound": 1852,
+    "derivative": 444,
+    "family": 0,
+    "etymology": 312
+  },
+  "resolved_node_count": 2674,
+  "duplicate_ids": 0,
+  "file_count": 0,
+  "entry_count": 0,
+  "duration_ms": 0,
+  "created_at": "2026-03-17T00:00:00+00:00",
+  "published": true,
+  "label_en": "Bavarian Dictionary – Letter D",
+  "truncated": false,
+  "notes": []
+}

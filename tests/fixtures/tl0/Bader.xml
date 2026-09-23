@@ -1,0 +1,554 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="teilex0.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="teilex0.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="lex-0" xml:lang="bar">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bayerisches Wörterbuch - Eintrag: Bader</title>
+        <author>
+          <persName>A.R.R.</persName>
+        </author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>
+          <orgName>Bayerische Akademie der Wissenschaften</orgName>
+        </publisher>
+        <pubPlace>München</pubPlace>
+        <date>2024-10-31</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC-BY-SA 4.0</licence>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listBibl type="dictionaries">
+          <bibl>Bayerisches Wörterbuch, hrsg. von der Kommission für Mundartforschung, erschienen bei De Gruyter Akademieforschung</bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>TEI Lex-0 Transformation von BDO-XML</p>
+      </projectDesc>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language role="objectLanguage" ident="bar">Bayerisch</language>
+        <language ident="de" role="workingLanguage">Deutsch</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2024-10-31">Erstellung des Eintrags</change>
+      <change when="2025-11-28">TEI Lex-0 Conversion</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <entry xml:id="bwb__Bader" xml:lang="bar">
+        <form type="lemma">
+          <orth>Bader</orth>
+        </form>
+        <gramGrp>
+          <gram type="pos">Substantiv</gram>
+          <gram type="gender">M</gram>
+        </gramGrp>
+        <etym>Mhd. <seg>badære</seg>, Nomen agentis zu
+                <ref target="bwb__baden1" type="entry">baden</ref>;
+                <bibl><author>Kluge-Seebold</author><biblScope unit="page">72</biblScope><note type="full-citation">Kluge, Friedrich: Etymologisches Wörterbuch der deutschen Sprache, Berlin/New York <hi rend="superscript">25</hi>2011 (bearb. von Elmar Seebold).</note></bibl>.</etym>
+        <xr type="related" subtype="compound">
+          <ref target="bwb__Bauernbader" type="entry">Bauernbader</ref>
+          <ref target="bwb__Brechenbader" type="entry">Brech(en)bader</ref>
+          <ref target="bwb__Dorfbader" type="entry">Dorfbader</ref>
+          <ref target="bwb__Ehebader" type="entry">Ehebader</ref>
+          <ref target="bwb__Ehehaftbader" type="entry">Ehehaftbader</ref>
+          <ref target="bwb__G&#xE4;ubader" type="entry">Gäubader</ref>
+          <ref target="bwb__Heubader" type="entry">Heubader</ref>
+          <ref target="bwb__Gemeinbader" type="entry">Gemeinbader</ref>
+          <ref target="bwb__Wasserbader" type="entry">Wasserbader</ref>
+          <ref target="bwb__Zahnbader" type="entry">Zahnbader</ref>
+        </xr>
+        <listBibl type="literature">
+          <head>Literatur</head>
+          <bibl>
+            <author>Delling</author>
+            <biblScope unit="volume">I</biblScope>
+            <biblScope unit="page">49</biblScope>
+            <note type="full-citation">Beiträge zu einem baierischen Idiotikon, ges. von Johann v. Delling, 2 Bde, München 1820.</note>
+            <note type="additional">*1764 München, †1838 ebd.; Jurist, Historiker</note>
+          </bibl>
+          <bibl>
+            <author>Schmeller</author>
+            <biblScope unit="volume">I</biblScope>
+            <biblScope unit="page">207f.</biblScope>
+            <note type="full-citation">Schmeller, Johann Andreas: Bayerisches Wörterbuch, bearb. von G. Karl Frommann, 2 Bde, München <hi rend="superscript">2</hi>1872-77 (Neudr. Aalen 1961, München 1985).</note>
+            <note type="additional">*1785 Tirschenreuth, †1852 München; Prof. für dt. Sprache, Kustos der Bayerischen Staatsbibliothek</note>
+          </bibl>
+          <bibl>
+            <title type="abbr">WBÖ</title>
+            <biblScope unit="volume">II</biblScope>
+            <biblScope unit="page">76f.</biblScope>
+            <note type="full-citation">Wörterbuch der bairischen Mundarten in Österreich, hg. im Auftrag der Österreichischen Akademie der Wissenschaften, Wien/Graz/Köln 1970ff.</note>
+          </bibl>
+          <bibl>
+            <title type="abbr">Schwäb.Wb.</title>
+            <biblScope unit="volume">I</biblScope>
+            <biblScope unit="page">569f.</biblScope>
+            <note type="full-citation">Schwäbisches Wörterbuch, bearb. von Hermann Fischer (Bd 6 von Wilhelm Pfleiderer), 6 Bde, Tübingen 1904-36.</note>
+          </bibl>
+          <bibl>
+            <title type="abbr">Schw.Id.</title>
+            <biblScope unit="volume">IV</biblScope>
+            <biblScope unit="page">1015f.</biblScope>
+            <note type="full-citation">Schweizerisches Idiotikon. Wörterbuch der schweizerdeutschen Sprache, Frauenfeld 1881ff.</note>
+          </bibl>
+          <bibl>
+            <title type="abbr">Suddt.Wb.</title>
+            <biblScope unit="volume">II</biblScope>
+            <biblScope unit="page">22</biblScope>
+            <note type="full-citation">Sudetendeutsches Wörterbuch, hg. von Heinz Engels, München 1988ff.</note>
+          </bibl>
+          <bibl>
+            <title type="abbr">DWB</title>
+            <biblScope unit="volume">I</biblScope>
+            <biblScope unit="page">1073f.</biblScope>
+            <note type="full-citation">Grimm, Jacob und Wilhelm Grimm: Deutsches Wörterbuch, 16 Bde, Leipzig 1854-1954 (Nachdr. München 1984).</note>
+          </bibl>
+          <bibl>
+            <title type="abbr">Frühnhd.Wb.</title>
+            <biblScope unit="volume">II</biblScope>
+            <biblScope unit="page">1679-1682</biblScope>
+            <note type="full-citation">Frühneuhochdeutsches Wörterbuch, hg. von Ulrich Goebel und Oskar Reichmann, Berlin/New York 1989ff.</note>
+          </bibl>
+          <bibl>
+            <author>Lexer</author>
+            <title type="abbr">HWb.</title>
+            <biblScope unit="volume">I</biblScope>
+            <biblScope unit="page">110f.</biblScope>
+            <note type="full-citation">Lexer, Matthias [v.]: Mittelhochdeutsches Handwörterbuch, 3 Bde, Leipzig 1872-78 (Neudr. Leipzig 1965).</note>
+          </bibl>
+          <bibl>
+            <title type="abbr">WMU</title>
+            <biblScope unit="volume">I</biblScope>
+            <biblScope unit="page">136</biblScope>
+            <note type="full-citation">Wörterbuch der mittelhochdeutschen Urkundensprache auf der Grundlage der altdeutschen Originalurkunden bis zum Jahr 1300, Berlin 1986ff.</note>
+          </bibl>
+          <bibl>
+            <title type="abbr">Ahd.Wb.</title>
+            <biblScope unit="volume">I</biblScope>
+            <biblScope unit="page">772</biblScope>
+            <note type="full-citation">Althochdeutsches Wörterbuch, bearb. u. hg. von Elisabeth Karg-Gasterstädt, Theodor Frings u.a., Berlin 1968ff.</note>
+          </bibl>
+          <bibl>
+            <author>Berthold</author>
+            <title type="abbr">Fürther Wb.</title>
+            <biblScope unit="page">26</biblScope>
+            <note type="full-citation">Berthold, Eugen: Dei hulli alli ô. Ein amüsantes Wörterbuch der Fürther Mundart, Fürth 1975.</note>
+            <note type="additional">*1897 Fürth, †1976 ebd.; Oberinspektor</note>
+          </bibl>
+          <bibl>
+            <author>Braun</author>
+            <title type="abbr">Gr.Wb.</title>
+            <biblScope unit="page">56</biblScope>
+            <note type="full-citation">Braun, Hermann: Großes Wörterbuch der Mundarten des Sechsämter-, Stift- und Egerlandes, Marktredwitz 1981ff.</note>
+            <note type="additional">*1909 Fleißen/Böhmen, †2005 Marktredwitz; Dr.phil., Oberstudienrat</note>
+          </bibl>
+          <bibl>
+            <author>Christl</author>
+            <title type="abbr">Aichacher Wb.</title>
+            <biblScope unit="page">16</biblScope>
+            <note type="full-citation">Christl, Karl: Aichacher Mundartlexikon, Aichach 1988.</note>
+            <note type="additional">*1922 Pfaffenberg MAL</note>
+          </bibl>
+          <bibl>
+            <author>Denz</author>
+            <title type="abbr">Windisch-Eschenbach</title>
+            <biblScope unit="page">107</biblScope>
+            <note type="full-citation">Denz, Josef: Die Mundart von Windisch-Eschenbach. Ein Beitrag zum Lautstand und zum Wortschatz des heutigen Nordbairischen, Frankfurt/Bern/Las Vegas 1977.</note>
+            <note type="additional">*1942 Windischeschenbach NEW; Dr.phil., Wörterbuchredaktor</note>
+          </bibl>
+          <bibl>
+            <author>Maas</author>
+            <title type="abbr">Nürnbg.Wb.</title>
+            <biblScope unit="page">70</biblScope>
+            <note type="full-citation">Maas, Herbert: Wou die Hasen Hoosn und die Hosen Huusn haaßn. Ein Nürnberger Wörterbuch, Nürnberg <hi rend="superscript">5</hi>1987.</note>
+            <note type="additional">*1928 Nürnberg, †2014 ebd.; Studiendirektor</note>
+          </bibl>
+          <bibl>
+            <author>Rasp</author>
+            <title type="abbr">Bgdn.Mda.</title>
+            <biblScope unit="page">21</biblScope>
+            <note type="full-citation">Rasp, Franz: Berchtesgadener Mundart, Berchtesgaden 1985.</note>
+            <note type="additional">*1940 Maria Gern BGD, †1988 Watzmann; Landwirt</note>
+          </bibl>
+          <bibl>
+            <author>Singer</author>
+            <title type="abbr">Arzbg.Wb.</title>
+            <biblScope unit="page">39</biblScope>
+            <note type="full-citation">Singer, Friedrich Wilhelm: Arzberger Wörterböichl. Ein sechsämterischer Sprachführer, Arzberg <hi rend="superscript">2</hi>1994.</note>
+            <note type="additional">*1918 Schacht WUN, †2003 Weiden; Arzt, Heimatforscher</note>
+          </bibl>
+        </listBibl>
+        <sense n="1" xml:id="bwb__Bader_1">
+          <def>zunftmäßiger Betreiber eines Badehauses</def>
+          <cit type="example" xml:id="id1">
+            <quote>Ich Chuͦnr(at) der pader auf dez spitals pad, burger zu
+                        Muͤnichen</quote>
+            <bibl>
+              <bibl>
+                <title type="abbr">Urk.Heiliggeistsp.Mchn</title>
+                <biblScope unit="page">189</biblScope>
+                <note type="full-citation">Die Urkunden des Heiliggeistspitals in München. 1250-1500, bearb. von Hubert Vogel, München 1960.</note>
+              </bibl>
+            </bibl>
+          </cit>
+          <cit type="example" xml:id="id2">
+            <quote>Ein jeder Bader soll seine Badstuben … fleißig, sauber und rein
+                        halten</quote>
+            <bibl>
+              <placeName type="ort">Obertraubling</placeName>
+              <placeName type="ortsteil">Niedertraubling</placeName>
+              <placeName type="landkreis">R</placeName>
+              <placeName type="bezirk">OP</placeName>
+              <placeName type="koordinaten">48.9602146, 12.1830128</placeName>
+              <bibl>
+                <title type="abbr">VHO</title>
+                <biblScope unit="page">84 (1934) 117</biblScope>
+                <note type="full-citation">Verhandlungen des Historischen Vereins für Oberpfalz und Regensburg, 1838ff.</note>
+              </bibl>
+            </bibl>
+          </cit>
+        </sense>
+        <sense n="2" xml:id="bwb__Bader_2">
+          <def>Bader</def>
+          <sense n="2a" xml:id="bwb__Bader_2a">
+            <def>heilkundlich tätiger Bader</def>
+            <usg type="geographic" xml:id="id3">OB</usg>
+            <usg type="frequency" corresp="#id3">mehrfach</usg>
+            <usg type="temporal" corresp="#id3">nach1958</usg>
+            <usg type="geographic" xml:id="id4">NB</usg>
+            <usg type="frequency" corresp="#id4">mehrfach</usg>
+            <usg type="temporal" corresp="#id4">nach1958</usg>
+            <usg type="geographic" xml:id="id5">MF</usg>
+            <usg type="frequency" corresp="#id5">mehrfach</usg>
+            <usg type="geographic" xml:id="id6">OP</usg>
+            <usg type="frequency" corresp="#id6">vereinzelt</usg>
+            <usg type="temporal" corresp="#id6">nach1958</usg>
+            <usg type="geographic" xml:id="id7">OF</usg>
+            <usg type="frequency" corresp="#id7">vereinzelt</usg>
+            <usg type="temporal" corresp="#id7">nach1958</usg>
+            <usg type="geographic" xml:id="id8">SCH</usg>
+            <usg type="frequency" corresp="#id8">vereinzelt</usg>
+            <usg type="temporal" corresp="#id8">nach1958</usg>
+            <cit type="example" xml:id="id9">
+              <note type="context" resp="source">den Zahn ließ man sich beim
+                                <seg type="mentioned">Bader</seg> ziehen, der richtige Arzt war viel zu
+                            umständlich</note>
+              <bibl>
+                <placeName type="ort">Erding</placeName>
+                <placeName type="ortsteil">Erding</placeName>
+                <placeName type="landkreis">ED</placeName>
+                <placeName type="bezirk">OB</placeName>
+                <placeName type="koordinaten">48.3064441, 11.9076579</placeName>
+              </bibl>
+            </cit>
+            <cit type="example" xml:id="id10">
+              <note type="context" resp="source">Ohrringe stechen nur
+                                <seg type="mentioned">d’Boda</seg>
+                  </note>
+              <bibl>
+                <placeName type="bezirk">NB</placeName>
+              </bibl>
+            </cit>
+            <cit type="example" xml:id="id11">
+              <quote>do gehst zum Boder und laßt da d’Henaraung
+                            außaschnein</quote>
+              <note type="context">(Ef.)</note>
+              <bibl>
+                <placeName type="ort">Regensburg</placeName>
+                <placeName type="ortsteil">Regensburg</placeName>
+                <placeName type="landkreis">R</placeName>
+                <placeName type="bezirk">OP</placeName>
+                <placeName type="koordinaten">49.013904, 12.100040</placeName>
+              </bibl>
+            </cit>
+            <cit type="example" xml:id="id12">
+              <quote>Boda spinna ja oisamm!</quote>
+              <bibl>
+                <bibl>
+                  <author>Graf</author>
+                  <title type="abbr">Kalendergesch.</title>
+                  <biblScope unit="page">84</biblScope>
+                  <note type="full-citation">Graf, Oskar Maria: Kalendergeschichten, München 1975.</note>
+                  <note type="additional">*1894 Berg STA, †1967 New York; Schriftsteller</note>
+                </bibl>
+              </bibl>
+            </cit>
+            <cit type="example" xml:id="id13">
+              <note type="context" resp="source">an andern Orten [um Griesbach] finden sich
+                            nur gewoͤhnliche <seg type="mentioned">Aderlasser</seg> und
+                                <seg type="mentioned">Bader</seg>vor</note>
+              <bibl>
+                <bibl>
+                  <author>Hazzi</author>
+                  <title type="abbr">Aufschl.</title>
+                  <biblScope unit="volume">III</biblScope>
+                  <biblScope unit="page">1168</biblScope>
+                  <note type="full-citation">Hazzi, Joseph: Statistische Aufschlüsse über das Herzogthum Baiern, 4 Bde, Nürnberg 1801-08.</note>
+                </bibl>
+              </bibl>
+            </cit>
+            <cit type="example" xml:id="id14">
+              <quote>dem Bader vor das Schrepfen 10 Kreuzer</quote>
+              <bibl>
+                <placeName type="ort">Tutzing</placeName>
+                <placeName type="ortsteil">Tutzing</placeName>
+                <placeName type="landkreis">STA</placeName>
+                <placeName type="bezirk">OB</placeName>
+                <placeName type="koordinaten">47.9086611, 11.2798274</placeName>
+                <bibl>
+                  <title type="abbr">Hygiene Obb.</title>
+                  <biblScope unit="page">87</biblScope>
+                  <note type="full-citation">Sauber! Hygiene früher in Oberbayern. Eine Annäherung an historische Wirklichkeiten, hg. von Franziska Lobenhofer-Hirschbold und Ariane Weidlich, Großweil 1995.</note>
+                </bibl>
+              </bibl>
+            </cit>
+            <entry xml:lang="bar" xml:id="id15">
+              <!-- In Vergleichen -->
+              <form type="phrase">
+                <orth>lügen wie ein Bader
+                        </orth>
+              </form>
+              <usg type="geographic" xml:id="id16">OB</usg>
+              <usg type="frequency" corresp="#id16">vereinzelt</usg>
+              <cit type="example" xml:id="id17">
+                <quote>der liagt wiara Boda</quote>
+                <bibl>
+                  <placeName type="ort">Burghausen</placeName>
+                  <placeName type="ortsteil">Burghausen</placeName>
+                  <placeName type="landkreis">AÖ</placeName>
+                  <placeName type="bezirk">OB</placeName>
+                  <placeName type="koordinaten">48.1689863, 12.8304816</placeName>
+                </bibl>
+              </cit>
+            </entry>
+            <entry xml:lang="bar" xml:id="id18">
+              <form type="phrase">
+                <orth/>
+              </form>
+              <cit type="example" xml:id="id19">
+                <quote>Dem pressierts ois wia an Båda</quote>
+                <bibl>
+                  <placeName type="ort">Simbach</placeName>
+                  <placeName type="ortsteil">Simbach</placeName>
+                  <placeName type="landkreis">PAN</placeName>
+                  <placeName type="bezirk">NB</placeName>
+                  <placeName type="koordinaten">48.267054, 13.025393</placeName>
+                </bibl>
+              </cit>
+            </entry>
+            <entry xml:lang="bar" xml:id="id20">
+              <!-- Sprichw. -->
+              <form type="phrase">
+                <orth/>
+              </form>
+              <cit type="example" xml:id="id21">
+                <quote>99 Boda und oa Schoülehra san hundad
+                                        Narn</quote>
+                <bibl>
+                  <placeName type="ort">Beilngries</placeName>
+                  <placeName type="ortsteil">Beilngries</placeName>
+                  <placeName type="landkreis">EI</placeName>
+                  <placeName type="bezirk">OB</placeName>
+                  <placeName type="koordinaten">49.035279, 11.4733811</placeName>
+                  <placeName type="bezirk">OB</placeName>
+                  <placeName type="bezirk">MF</placeName>
+                  <placeName type="bezirk">SCH</placeName>
+                </bibl>
+              </cit>
+            </entry>
+            <entry xml:lang="bar" xml:id="id22">
+              <!-- Rätsel -->
+              <form type="phrase">
+                <orth/>
+              </form>
+              <cit type="example" xml:id="id23">
+                <bibl>
+                  <placeName type="ort">Fürstenzell</placeName>
+                  <placeName type="ortsteil">Höhenstadt</placeName>
+                  <placeName type="landkreis">PA</placeName>
+                  <placeName type="bezirk">NB</placeName>
+                  <placeName type="koordinaten">48.499949, 13.315249</placeName>
+                </bibl>
+              </cit>
+            </entry>
+            <sense xml:id="id24">
+              <def>abwertend Quacksalber</def>
+              <usg type="geographic" xml:id="id25">OB</usg>
+              <usg type="frequency" corresp="#id25">vereinzelt</usg>
+              <usg type="geographic" xml:id="id26">NB</usg>
+              <usg type="frequency" corresp="#id26">vereinzelt</usg>
+              <usg type="geographic" xml:id="id27">OP</usg>
+              <usg type="frequency" corresp="#id27">vereinzelt</usg>
+              <usg type="geographic" xml:id="id28">SCH</usg>
+              <usg type="frequency" corresp="#id28">vereinzelt</usg>
+              <cit type="example" xml:id="id29">
+                <quote>Båda</quote>
+                <note type="context">Kurpfuscher</note>
+                <bibl>
+                  <placeName type="ort">Friedberg</placeName>
+                  <placeName type="ortsteil">Friedberg</placeName>
+                  <placeName type="landkreis">AIC</placeName>
+                  <placeName type="bezirk">SCH</placeName>
+                  <placeName type="koordinaten">48.3549199, 10.9838928</placeName>
+                </bibl>
+              </cit>
+            </sense>
+          </sense>
+          <sense n="2b" xml:id="bwb__Bader_2b">
+            <def>Friseur</def>
+            <usg type="geographic" xml:id="id30">OB</usg>
+            <usg type="frequency" corresp="#id30">vielfach</usg>
+            <usg type="temporal" corresp="#id30">nach1958</usg>
+            <usg type="geographic" xml:id="id31">NB</usg>
+            <usg type="frequency" corresp="#id31">vielfach</usg>
+            <usg type="temporal" corresp="#id31">nach1958</usg>
+            <usg type="geographic" xml:id="id32">OP</usg>
+            <usg type="frequency" corresp="#id32">vielfach</usg>
+            <usg type="temporal" corresp="#id32">nach1958</usg>
+            <usg type="geographic" xml:id="id33">OF</usg>
+            <usg type="frequency" corresp="#id33">vielfach</usg>
+            <usg type="temporal" corresp="#id33">nach1958</usg>
+            <usg type="geographic" xml:id="id34">MF</usg>
+            <usg type="frequency" corresp="#id34">vielfach</usg>
+            <usg type="temporal" corresp="#id34">nach1958</usg>
+            <usg type="geographic" xml:id="id35">SCH</usg>
+            <usg type="frequency" corresp="#id35">vielfach</usg>
+            <usg type="temporal" corresp="#id35">nach1958</usg>
+            <cit type="example" xml:id="id36">
+              <quote>dön hod da Boda d’Haar mit da Goasl roghaut!</quote>
+              <note type="context" resp="source">schlecht geschnitten</note>
+              <bibl>
+                <placeName type="ort">Hohenpeißenberg</placeName>
+                <placeName type="ortsteil">Hohenpeißenberg</placeName>
+                <placeName type="landkreis">WM</placeName>
+                <placeName type="bezirk">OB</placeName>
+                <placeName type="koordinaten">47.7941442, 11.0057418</placeName>
+              </bibl>
+            </cit>
+            <cit type="example" xml:id="id37">
+              <quote>Boda</quote>
+              <note type="context" resp="source">Barbier</note>
+              <bibl>
+                <placeName type="ort">Weiden in der Oberpfalz</placeName>
+                <placeName type="ortsteil">Weiden</placeName>
+                <placeName type="landkreis">WEN</placeName>
+                <placeName type="bezirk">OP</placeName>
+                <placeName type="koordinaten">49.676727, 12.162220</placeName>
+              </bibl>
+            </cit>
+            <cit type="example" xml:id="id38">
+              <quote>Maa Vatter wa ja selwer a Boder</quote>
+              <bibl>
+                <bibl>
+                  <author>Schemm</author>
+                  <title type="abbr">Stoagaß</title>
+                  <biblScope unit="page">9</biblScope>
+                  <note type="full-citation">Schemm, Otto: Stoagaß Nummera 17. Erinnerungen an eine Kindheit, Hof 1980.</note>
+                  <note type="additional">*1920 Brand WUN, †1996 Arzberg WUN; Rektor</note>
+                </bibl>
+              </bibl>
+            </cit>
+          </sense>
+          <sense n="2c" xml:id="bwb__Bader_2c">
+            <def>Dentist, Zahnarzt</def>
+            <usg type="geographic" xml:id="id39">NB</usg>
+            <usg type="frequency" corresp="#id39">vielfach</usg>
+            <usg type="temporal" corresp="#id39">nach1958</usg>
+            <usg type="geographic" xml:id="id40">OB</usg>
+            <usg type="frequency" corresp="#id40">mehrfach</usg>
+            <usg type="temporal" corresp="#id40">nach1958</usg>
+            <usg type="geographic" xml:id="id41">OP</usg>
+            <usg type="frequency" corresp="#id41">vereinzelt</usg>
+            <usg type="temporal" corresp="#id41">nach1958</usg>
+            <usg type="geographic" xml:id="id42">OF</usg>
+            <usg type="frequency" corresp="#id42">vereinzelt</usg>
+            <usg type="temporal" corresp="#id42">nach1958</usg>
+            <usg type="geographic" xml:id="id43">MF</usg>
+            <usg type="frequency" corresp="#id43">vereinzelt</usg>
+            <usg type="temporal" corresp="#id43">nach1958</usg>
+            <usg type="geographic" xml:id="id44">SCH</usg>
+            <usg type="frequency" corresp="#id44">vereinzelt</usg>
+            <usg type="temporal" corresp="#id44">nach1958</usg>
+            <cit type="example" xml:id="id45">
+              <quote>Båda</quote>
+              <note type="context" resp="source">so wird der Zahnarzt
+                            genannt</note>
+              <bibl>
+                <placeName type="ort">Ettal</placeName>
+                <placeName type="ortsteil">Ettal</placeName>
+                <placeName type="landkreis">GAP</placeName>
+                <placeName type="bezirk">OB</placeName>
+                <placeName type="koordinaten">47.5692548, 11.0939733</placeName>
+              </bibl>
+            </cit>
+          </sense>
+        </sense>
+        <sense n="3" xml:id="bwb__Bader_3">
+          <def>Arzt</def>
+          <cit type="example" xml:id="id46">
+            <quote>allerlai erzt, so mit der hand arbaiten, als wunderzt apoteker
+                        pader</quote>
+            <bibl>
+              <bibl>
+                <author>Aventin</author>
+                <biblScope unit="volume">IV</biblScope>
+                <biblScope unit="page">441,7f. (Chron.)</biblScope>
+                <note type="full-citation">Johann Turmair’s genannt Aventinus sämmtliche Werke, 6 Bde, München 1881-1908.</note>
+                <note type="additional">*1477 Abensberg KEH, †1534 Regensburg; Prinzenerzieher, Geschichtsschreiber</note>
+              </bibl>
+            </bibl>
+          </cit>
+          <cit type="example" xml:id="id47">
+            <quote>hat ihm Kein dockhter noch Pader helfen können</quote>
+            <bibl>
+              <placeName type="ort"/>
+              <placeName type="ortsteil">Kunterweg</placeName>
+              <placeName type="landkreis"/>
+              <placeName type="bezirk"/>
+              <placeName type="koordinaten">47.61130560820807, 12.883818643179552</placeName>
+              <bibl>
+                <biblScope unit="page">(Votivtafel)</biblScope>
+              </bibl>
+            </bibl>
+          </cit>
+        </sense>
+        <sense n="4" xml:id="bwb__Bader_4">
+          <def>Libelle Odonata
+         </def>
+          <cit type="example" xml:id="id48">
+            <quote>Boda</quote>
+            <bibl>
+              <placeName type="ort">Floß</placeName>
+              <placeName type="ortsteil">Floß</placeName>
+              <placeName type="landkreis">NEW</placeName>
+              <placeName type="bezirk">OP</placeName>
+              <placeName type="koordinaten">49.7255408, 12.278355</placeName>
+            </bibl>
+          </cit>
+        </sense>
+        <form type="pronunciation">
+          <pron>
+            <note>
+         <placeName type="bezirk">OB</placeName>,
+                <placeName type="bezirk">NB</placeName>, <placeName type="bezirk">SCH</placeName>
+         <mentioned>bǭdα</mentioned> u.ä., <placeName type="bezirk">OP</placeName>, <placeName type="bezirk">OF</placeName>, <placeName type="bezirk">MF</placeName>, <placeName type="bezirk">SCH</placeName>
+                (<placeName type="landkreis">ND</placeName>) <mentioned>bōdα</mentioned>, vereinz.
+                <mentioned>bādr</mentioned>, <mentioned>-αr</mentioned>
+                (<placeName type="landkreis">FFB</placeName>, <placeName type="landkreis">LL</placeName>, <placeName type="landkreis">SOG</placeName>; <placeName type="landkreis">FDB</placeName>), im Inl. mit <mentioned>-r-</mentioned> (<placeName type="landkreis">AÖ</placeName>; <placeName type="landkreis">GRI</placeName>); in Analogie zu <ref target="bwb__baden1" type="entry">baden</ref>
+         <mentioned>bǫurα</mentioned> (<placeName type="landkreis">GRI</placeName>).</note>
+          </pron>
+        </form>
+      </entry>
+    </body>
+  </text>
+</TEI>

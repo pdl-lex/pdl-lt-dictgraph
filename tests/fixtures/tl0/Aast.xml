@@ -1,0 +1,343 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="teilex0.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="teilex0.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" type="lex-0" xml:lang="bar">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bayerisches Wörterbuch - Eintrag: Aas(t)</title>
+        <author>
+          <persName>A.R.R.</persName>
+        </author>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>
+          <orgName>Bayerische Akademie der Wissenschaften</orgName>
+        </publisher>
+        <pubPlace>München</pubPlace>
+        <date>2024-10-31</date>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC-BY-SA 4.0</licence>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listBibl type="dictionaries">
+          <bibl>Bayerisches Wörterbuch, hrsg. von der Kommission für Mundartforschung, erschienen bei De Gruyter Akademieforschung</bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>TEI Lex-0 Transformation von BDO-XML</p>
+      </projectDesc>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language role="objectLanguage" ident="bar">Bayerisch</language>
+        <language ident="de" role="workingLanguage">Deutsch</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2024-10-31">Erstellung des Eintrags</change>
+      <change when="2025-11-28">TEI Lex-0 Conversion</change>
+    </revisionDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <entry xml:id="bwb__Aast" xml:lang="bar">
+        <form type="lemma">
+          <orth>Aas(t)</orth>
+          <form type="search">
+            <orth>Aast</orth>
+          </form>
+          <form type="search">
+            <orth>Aas</orth>
+          </form>
+        </form>
+        <gramGrp>
+          <gram type="pos">Substantiv</gram>
+          <gram type="gender">N</gram>
+        </gramGrp>
+        <etym>Mhd. <seg>âs</seg> aus einem idg. Wort mit
+            Grundbed. ‘als Fraß dienend’, zur Wz. <seg>*ed-</seg> essen;
+            seit mhd. Zeit Vermischung mit <seg>âz</seg> Speise (<ref target="bwb__A&#xDF;1" type="entry">Aß<hi rend="superscript">1</hi>
+         </ref>);
+                <bibl><author>
+               22Kluge-Seebold</author><biblScope unit="page">1f.</biblScope><note type="full-citation">Kluge, Friedrich: Etymologisches Wörterbuch der deutschen Sprache, Berlin/New York <hi rend="superscript">22</hi>1989 (bearb. von Elmar Seebold).</note></bibl>
+      </etym>
+        <xr type="related" subtype="compound">
+          <ref target="bwb__Rabenaast" type="entry">Rabenaas(t)</ref>
+          <ref target="bwb__Schinderaast" type="entry">Schind(er)aas(t)</ref>
+          <ref target="bwb__Stinkaast" type="entry">Stinkaas(t)</ref>
+          <ref target="bwb__Strahlaast" type="entry">Strahlaas(t)</ref>
+        </xr>
+        <listBibl type="literature">
+          <head>Literatur</head>
+          <bibl>
+            <author>Schmeller</author>
+            <biblScope unit="volume">I</biblScope>
+            <biblScope unit="page">155</biblScope>
+            <note type="full-citation">Schmeller, Johann Andreas: Bayerisches Wörterbuch, bearb. von G. Karl Frommann, 2 Bde, München <hi rend="superscript">2</hi>1872-77 (Neudr. Aalen 1961, München 1985).</note>
+            <note type="additional">*1785 Tirschenreuth, †1852 München; Prof. für dt. Sprache, Kustos der Bayerischen Staatsbibliothek</note>
+          </bibl>
+          <bibl>
+            <title type="abbr">WBÖ</title>
+            <biblScope unit="volume">I</biblScope>
+            <biblScope unit="page">384f.</biblScope>
+            <note type="full-citation">Wörterbuch der bairischen Mundarten in Österreich, hg. im Auftrag der Österreichischen Akademie der Wissenschaften, Wien/Graz/Köln 1970ff.</note>
+          </bibl>
+          <bibl>
+            <title type="abbr">Schwäb.Wb.</title>
+            <biblScope unit="volume">I</biblScope>
+            <biblScope unit="page">335f.</biblScope>
+            <note type="full-citation">Schwäbisches Wörterbuch, bearb. von Hermann Fischer (Bd 6 von Wilhelm Pfleiderer), 6 Bde, Tübingen 1904-36.</note>
+          </bibl>
+          <bibl>
+            <title type="abbr">Schw.Id.</title>
+            <biblScope unit="volume">I</biblScope>
+            <biblScope unit="page">497</biblScope>
+            <note type="full-citation">Schweizerisches Idiotikon. Wörterbuch der schweizerdeutschen Sprache, Frauenfeld 1881ff.</note>
+          </bibl>
+          <bibl>
+            <title type="abbr">Suddt.Wb.</title>
+            <biblScope unit="volume">I</biblScope>
+            <biblScope unit="page">3</biblScope>
+            <note type="full-citation">Sudetendeutsches Wörterbuch, hg. von Heinz Engels, München 1988ff.</note>
+          </bibl>
+          <bibl>
+            <title type="abbr">
+                  2DWB</title>
+            <biblScope unit="volume">I</biblScope>
+            <biblScope unit="page">12-15</biblScope>
+            <note type="full-citation">Deutsches Wörterbuch von Jacob Grimm und Wilhelm Grimm. Neubearbeitung, Leipzig 1965ff.</note>
+          </bibl>
+          <bibl>
+            <author>Lexer</author>
+            <title type="abbr">HWb.</title>
+            <biblScope unit="volume">I</biblScope>
+            <biblScope unit="page">99</biblScope>
+            <note type="full-citation">Lexer, Matthias [v.]: Mittelhochdeutsches Handwörterbuch, 3 Bde, Leipzig 1872-78 (Neudr. Leipzig 1965).</note>
+          </bibl>
+          <bibl>
+            <author>Berthold</author>
+            <title type="abbr">Fürther Wb.</title>
+            <biblScope unit="page">3</biblScope>
+            <note type="full-citation">Berthold, Eugen: Dei hulli alli ô. Ein amüsantes Wörterbuch der Fürther Mundart, Fürth 1975.</note>
+            <note type="additional">*1897 Fürth, †1976 ebd.; Oberinspektor</note>
+          </bibl>
+        </listBibl>
+        <sense n="1" xml:id="bwb__Aast_1">
+          <def>Kadaver, verwesender Tierkörper</def>
+          <usg type="geographic" xml:id="id1">OB</usg>
+          <usg type="frequency" corresp="#id1">mehrfach</usg>
+          <usg type="temporal" corresp="#id1">nach1958</usg>
+          <usg type="geographic" xml:id="id2">NB</usg>
+          <usg type="frequency" corresp="#id2">mehrfach</usg>
+          <usg type="temporal" corresp="#id2">nach1958</usg>
+          <usg type="geographic" xml:id="id3">OP</usg>
+          <usg type="frequency" corresp="#id3">vereinzelt</usg>
+          <usg type="temporal" corresp="#id3">nach1958</usg>
+          <usg type="geographic" xml:id="id4">SCH</usg>
+          <usg type="frequency" corresp="#id4">vereinzelt</usg>
+          <usg type="temporal" corresp="#id4">nach1958</usg>
+          <usg type="geographic" xml:id="id5">MF</usg>
+          <usg type="frequency" corresp="#id5">vereinzelt</usg>
+          <usg type="temporal" corresp="#id5">nach1958</usg>
+          <cit type="example" xml:id="id6">
+            <quote>Aas</quote>
+            <note type="context" resp="source">wenn ein Tier schon länger liegt, dagegen
+                            <seg type="mentioned">Luder</seg>, wenn das Fell noch zu gebrauchen
+                        ist</note>
+            <bibl>
+              <placeName type="ort">Kreuth</placeName>
+              <placeName type="ortsteil">Kreuth</placeName>
+              <placeName type="landkreis">MB</placeName>
+              <placeName type="bezirk">OB</placeName>
+              <placeName type="koordinaten">47.6410174, 11.7442455</placeName>
+            </bibl>
+          </cit>
+          <cit type="example" xml:id="id7">
+            <quote>Åås</quote>
+            <note type="context" resp="source">stinkendes, verwesendes
+                        Fleisch</note>
+            <bibl>
+              <placeName type="ort">Nabburg</placeName>
+              <placeName type="ortsteil">Nabburg</placeName>
+              <placeName type="landkreis">SAD</placeName>
+              <placeName type="bezirk">OP</placeName>
+              <placeName type="koordinaten">49.4509736, 12.1790102</placeName>
+            </bibl>
+          </cit>
+          <cit type="example" xml:id="id8">
+            <quote>Do er also rait und floch, da lag ein âß am weg</quote>
+            <bibl>
+              <bibl>
+                <author>Aventin</author>
+                <biblScope unit="volume">IV</biblScope>
+                <biblScope unit="page">800,7f. (Chron.)</biblScope>
+                <note type="full-citation">Johann Turmair’s genannt Aventinus sämmtliche Werke, 6 Bde, München 1881-1908.</note>
+                <note type="additional">*1477 Abensberg KEH, †1534 Regensburg; Prinzenerzieher, Geschichtsschreiber</note>
+              </bibl>
+            </bibl>
+          </cit>
+          <sense xml:id="id9">
+            <def>vom Menschen</def>
+            <cit type="example" xml:id="id10">
+              <quote>der vogel [Meergans] ist girig
+                            allermaist nâch menschleichem âs</quote>
+              <bibl>
+                <bibl>
+                  <author>Konrad</author>
+                  <title type="abbr">vM BdN</title>
+                  <biblScope unit="volume">205</biblScope>
+                  <biblScope unit="page">13f.</biblScope>
+                  <note type="full-citation">Konrad von Megenberg: Das Buch der Natur, hg. von Franz Pfeiffer, Stuttgart 1861 (Nachdr. Hildesheim 1962).</note>
+                  <note type="additional">*1309 Mäbenberg SC (?), †1374 Regensburg; Theologe, Naturwissenschaftler</note>
+                </bibl>
+              </bibl>
+            </cit>
+          </sense>
+        </sense>
+        <sense n="2" xml:id="bwb__Aast_2">
+          <def>Fleischseite der Haut</def>
+          <cit type="example" xml:id="id11">
+            <quote>‘Arm oder `As</quote>
+            <note type="context" resp="source">Haar- oder Fleischseite einer
+                        Haut</note>
+            <bibl>
+              <bibl>
+                <author>Schmeller</author>
+                <biblScope unit="volume">I</biblScope>
+                <biblScope unit="page">155</biblScope>
+                <note type="full-citation">Schmeller, Johann Andreas: Bayerisches Wörterbuch, bearb. von G. Karl Frommann, 2 Bde, München <hi rend="superscript">2</hi>1872-77 (Neudr. Aalen 1961, München 1985).</note>
+                <note type="additional">*1785 Tirschenreuth, †1852 München; Prof. für dt. Sprache, Kustos der Bayerischen Staatsbibliothek</note>
+              </bibl>
+            </bibl>
+          </cit>
+          <cit type="example" xml:id="id12">
+            <quote>an dem as, als an dem aerben</quote>
+            <bibl>
+              <bibl>
+                <title type="abbr">Stadtr.Mchn (Dirr)</title>
+                <biblScope unit="volume">I</biblScope>
+                <biblScope unit="page">272,18f.</biblScope>
+                <note type="full-citation">Denkmäler des Münchner Stadtrechts, 1.Bd (2 Tle) 1158-1403, bearb. und eingeleitet von Pius Dirr, München 1934-36.</note>
+              </bibl>
+            </bibl>
+          </cit>
+        </sense>
+        <sense n="3" xml:id="bwb__Aast_3">
+          <def>Schimpfw. für einen faulen, dummen, böswilligen Menschen</def>
+          <usg type="geographic" xml:id="id13">OB</usg>
+          <usg type="frequency" corresp="#id13">mehrfach</usg>
+          <usg type="temporal" corresp="#id13">nach1958</usg>
+          <usg type="geographic" xml:id="id14">NB</usg>
+          <usg type="frequency" corresp="#id14">mehrfach</usg>
+          <usg type="temporal" corresp="#id14">nach1958</usg>
+          <usg type="geographic" xml:id="id15">OP</usg>
+          <usg type="frequency" corresp="#id15">mehrfach</usg>
+          <usg type="temporal" corresp="#id15">nach1958</usg>
+          <usg type="geographic" xml:id="id16">OF</usg>
+          <usg type="frequency" corresp="#id16">mehrfach</usg>
+          <usg type="temporal" corresp="#id16">nach1958</usg>
+          <usg type="geographic" xml:id="id17">MF</usg>
+          <usg type="frequency" corresp="#id17">mehrfach</usg>
+          <usg type="temporal" corresp="#id17">nach1958</usg>
+          <usg type="geographic" xml:id="id18">SCH</usg>
+          <usg type="frequency" corresp="#id18">mehrfach</usg>
+          <usg type="temporal" corresp="#id18">nach1958</usg>
+          <cit type="example" xml:id="id19">
+            <quote>du Ås du stingats!</quote>
+            <bibl>
+              <placeName type="ort">Kolbermoor</placeName>
+              <placeName type="ortsteil">Kolbermoor</placeName>
+              <placeName type="landkreis">RO</placeName>
+              <placeName type="bezirk">OB</placeName>
+              <placeName type="koordinaten">47.8556623, 12.0595795</placeName>
+            </bibl>
+          </cit>
+          <cit type="example" xml:id="id20">
+            <quote>du bischt aba a fauls Aas</quote>
+            <bibl>
+              <placeName type="ort">Wettstetten</placeName>
+              <placeName type="ortsteil">Wettstetten</placeName>
+              <placeName type="landkreis">EI</placeName>
+              <placeName type="bezirk">OB</placeName>
+              <placeName type="koordinaten">48.823139, 11.414169</placeName>
+            </bibl>
+          </cit>
+          <cit type="example" xml:id="id21">
+            <quote>Oust</quote>
+            <note type="context" resp="source">nichtswürdiger Mensch</note>
+            <bibl>
+              <bibl>
+                <author>Bauernfeind</author>
+                <title type="abbr">Nordopf.</title>
+                <biblScope unit="page">146</biblScope>
+                <note type="full-citation">Bauernfeind, Wolfgang: Aus dem Volksleben. Sitten, Sagen und Gebräuche der Nordoberpfalz, Regensburg 1910 (Neudr. Windischeschenbach 1979).</note>
+                <note type="additional">*1859 Naabdemenreuth NEW, †1938 ebd.; Landwirt, Schriftsteller</note>
+              </bibl>
+            </bibl>
+          </cit>
+          <sense xml:id="id22">
+            <def>Freche, vorlaute Frau</def>
+            <usg type="geographic" xml:id="id23">OB</usg>
+            <usg type="frequency" corresp="#id23">vereinzelt</usg>
+            <usg type="temporal" corresp="#id23">nach1958</usg>
+            <usg type="geographic" xml:id="id24">NB</usg>
+            <usg type="frequency" corresp="#id24">vereinzelt</usg>
+            <usg type="temporal" corresp="#id24">nach1958</usg>
+            <usg type="geographic" xml:id="id25">MF</usg>
+            <usg type="frequency" corresp="#id25">vereinzelt</usg>
+            <usg type="temporal" corresp="#id25">nach1958</usg>
+          </sense>
+          <sense xml:id="id26">
+            <def>anerkennend od. scherzh.</def>
+            <usg type="geographic" xml:id="id27">NB</usg>
+            <usg type="frequency" corresp="#id27">vereinzelt</usg>
+            <usg type="temporal" corresp="#id27">nach1958</usg>
+            <usg type="geographic" xml:id="id28">OP</usg>
+            <usg type="frequency" corresp="#id28">vereinzelt</usg>
+            <cit type="example" xml:id="id29">
+              <quote>Aas</quote>
+              <note type="context" resp="source">spaßige, witzige
+                            Mannsperson</note>
+              <bibl>
+                <placeName type="ort">Patersdorf</placeName>
+                <placeName type="ortsteil">Patersdorf</placeName>
+                <placeName type="landkreis">REG</placeName>
+                <placeName type="bezirk">NB</placeName>
+                <placeName type="koordinaten">49.0157397, 12.985586</placeName>
+              </bibl>
+            </cit>
+            <cit type="example" xml:id="id30">
+              <quote>Aust</quote>
+              <note type="context" resp="source">kleines lebhaftes, pfiffiges
+                            Mädchen</note>
+              <bibl>
+                <bibl>
+                  <author>Konrad</author>
+                  <title type="abbr">nördl.Opf.</title>
+                  <biblScope unit="page">2</biblScope>
+                  <note type="full-citation">Konrad, Theresia: Aus der Mundart der nördlichen Oberpfalz. Wörter, Redewendungen und Reime ges. in den Jahren 1976-78, masch. Wiesau 1978.</note>
+                </bibl>
+              </bibl>
+            </cit>
+          </sense>
+        </sense>
+        <form type="pronunciation">
+          <pron>
+            <note>Im Gesamtgeb. in Angleichung an
+            Ugs. <mentioned>å̄s</mentioned>, <mentioned>ǭs</mentioned>, daneben nbair.
+                <mentioned>ǫus</mentioned> (<placeName type="landkreis">BUL</placeName>, <placeName type="landkreis">NEW</placeName>; <placeName type="landkreis">FÜ</placeName>, <placeName type="landkreis">SC</placeName>,
+                <placeName type="landkreis">WUG</placeName>), vereinz. mit epithetischem Dental
+                <mentioned>ǫusd</mentioned> (<placeName type="landkreis">NEW</placeName>, <placeName type="landkreis">TIR</placeName>).— Pl. (nur vereinz.) <mentioned>ęisdα</mentioned> (<placeName type="landkreis">NEW</placeName>).</note>
+          </pron>
+        </form>
+        <xr type="related" subtype="derivative">
+          <ref target="bwb__aasen" type="entry">aasen</ref>
+        </xr>
+      </entry>
+    </body>
+  </text>
+</TEI>

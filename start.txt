@@ -1,0 +1,8 @@
+Backend
+Repo-Root:
+uv run uvicorn pdl_lt_dictgraph.api.main:app --reload
+
+Frontend:
+cd frontend
+npm install        # nur beim ersten Mal
+npm run dev

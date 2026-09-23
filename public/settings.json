@@ -1,6 +1,0 @@
-{
-  "_comment": "strictLimits: true = Demo-VM (harte Grenzen), false = lokale Installation (Warnung + Bestätigung möglich)",
-  "maxFileSizeMB": 20,
-  "maxTotalEdges": 100000,
-  "strictLimits": true
-}
