@@ -20,3 +20,7 @@ data/
 CLAUDE.md
 .claude/
 start.txt
+
+# Local working files (Claude, notes, secrets, editor) - never versioned
+internal/
+.vscode/
