@@ -15,3 +15,8 @@ __pycache__/
 # Der Startbestand des Katalogs liegt in seed_graphs/ und wird beim ersten
 # Start hierher kopiert.
 data/
+
+# Lokale Arbeits-/Claude-Dateien
+CLAUDE.md
+.claude/
+start.txt
