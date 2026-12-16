@@ -1,7 +1,7 @@
 """Lokale SQLite-Datei für den wbdb-Artikelindex.
 
 Ohne Nutzerverwaltung gibt es kein `auth`-Paket — dieser Cache ist der einzige
-lokale Zustand. In `pdl-lt-dictconsistency_v2` hing `index_store.py` an
+lokale Zustand. In `pdl-lt-dictconsistency` hing `index_store.py` an
 `auth/db.py:39-56`; das ist die einzige Kopplung, die beim Portieren zu lösen
 war.
 """

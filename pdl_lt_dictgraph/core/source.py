@@ -1,5 +1,5 @@
 """Dateizugriff für die Graph-Kernlogik — übernommen aus
-pdl-lt-dictconsistency_v2 (core/source.py), ohne `get_quelle`: die
+pdl-lt-dictconsistency (core/source.py), ohne `get_quelle`: die
 Quellenangabe ist eine Sache der Prüfungen, nicht des Graphen."""
 from __future__ import annotations
 

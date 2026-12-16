@@ -1,6 +1,6 @@
 """Verbindung zu wbdb — Rolle `wbdb_dictgraph`, rein lesend.
 
-Übernommen aus `pdl-lt-dictconsistency_v2/wbdb/connection.py`
+Übernommen aus `pdl-lt-dictconsistency/wbdb/connection.py`
 (siehe pdl-lt-wbdb/readme/Readme Access WBDB.md §4), ohne `index_principal()`:
 Dort gibt es einen Principal je angemeldetem Menschen, weshalb der Index-Cache
 ein Obermenge aller Sichten sein muss. Hier gibt es genau einen Principal

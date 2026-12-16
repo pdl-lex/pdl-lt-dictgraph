@@ -1,6 +1,6 @@
 """Lokaler Cache des wbdb-Artikelbestands — Baum-Browser und schnelles Laden.
 
-Übernommen aus `pdl-lt-dictconsistency_v2/wbdb/index_store.py`, mit zwei
+Übernommen aus `pdl-lt-dictconsistency/wbdb/index_store.py`, mit zwei
 inhaltlichen Ergänzungen:
 
 **`has_tl0`.** Dieses Werkzeug liest nicht `source.document` (BDO-XML), sondern

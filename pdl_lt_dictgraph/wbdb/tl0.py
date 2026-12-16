@@ -1,6 +1,6 @@
 """TL0-Artikel aus wbdb holen und als Dateien ablegen.
 
-Das ist die wbdb-Hälfte dessen, was in `pdl-lt-dictconsistency_v2` in
+Das ist die wbdb-Hälfte dessen, was in `pdl-lt-dictconsistency` in
 `core/data.py:262-398` steht. Sie liegt hier statt in `core/`, weil sie —
 anders als die Dateilogik — ohne psycopg nicht läuft; damit entfällt der
 verzögerte Import, den die Vorlage dort braucht.

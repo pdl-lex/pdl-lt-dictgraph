@@ -1,6 +1,6 @@
 // Baum für den Datenbank-Tab: Wörterbuch → Buchstabe → Artikel.
 //
-// Gegenüber der Vorlage (pdl-lt-dictconsistency_v2) zeigt jede Ebene mit, wie
+// Gegenüber der Vorlage (pdl-lt-dictconsistency) zeigt jede Ebene mit, wie
 // viele Artikel überhaupt Relationen tragen. Ohne diese Zahl wählt jemand
 // 73.950 wbf-Artikel aus und bekommt einen leeren Graphen: wbf trägt im
 // gesamten Bestand keine einzige Relation, dibs nur Etymologie.

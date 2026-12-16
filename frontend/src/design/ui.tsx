@@ -302,7 +302,7 @@ export function Eyebrow({ children }: { children: ReactNode }) {
 
 /** Modaler Dialog. Esc und Klick auf den Hintergrund schließen.
  *
- *  Das Muster stammt aus `pdl-lt-dictconsistency_v2/layout/DataDialog.tsx`;
+ *  Das Muster stammt aus `pdl-lt-dictconsistency/layout/DataDialog.tsx`;
  *  es steckt hier in einem eigenen Baustein, weil drei Stellen es brauchen:
  *  Datenwahl, PNG-Export und Veröffentlichen. */
 export function Dialog({

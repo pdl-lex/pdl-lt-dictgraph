@@ -7,7 +7,7 @@ dictconsistency auf ~70 s). Ohne Fortschrittsanzeige wartet niemand darauf.
 Rein im Prozess, ein `dict`: Aufträge gehören zu genau einer Interaktion, ein
 Neustart verliert sie, und dann klickt man eben erneut.
 
-Übernommen aus `pdl-lt-dictconsistency_v2/wbdb/load_jobs.py`, ohne
+Übernommen aus `pdl-lt-dictconsistency/wbdb/load_jobs.py`, ohne
 `owner_user_id`: Dieses Werkzeug hat keine Anmeldung, die Prüfung dort wäre
 `None != None` und damit immer wahr — eine Zugangsprüfung, die keine ist. Die
 nicht erratbare Auftrags-id trägt die Absicherung allein.

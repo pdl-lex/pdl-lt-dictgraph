@@ -1,6 +1,6 @@
 """Dateien hinein — Upload (XML/ZIP/Ordner), Entpacken, Scan, Aufräumen.
 
-Übernommen aus `pdl-lt-dictconsistency_v2` (core/data.py). Dieses Modul kennt
+Übernommen aus `pdl-lt-dictconsistency` (core/data.py). Dieses Modul kennt
 Dateien und Sessions; von TEI, Graphen und der Datenbank hat es nie gehört.
 Sein Ergebnis ist ein Verzeichnis — dieselbe Naht wie dort, und eine
 wbdb-Auswahl wird später in genau so eine Session materialisiert.

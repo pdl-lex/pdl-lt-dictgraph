@@ -2,7 +2,7 @@
 
 `_current_scope` ist der einzige Punkt, an dem der Cache Postgres braucht —
 ersetzt man ihn, lässt sich die gesamte Auswahl- und Filterlogik prüfen.
-Genau dieser Trick steht in `pdl-lt-dictconsistency_v2/tests/test_index_store.py`.
+Genau dieser Trick steht in `pdl-lt-dictconsistency/tests/test_index_store.py`.
 """
 from __future__ import annotations
 

@@ -1,6 +1,6 @@
 // Zweisprachige Oberfläche (Deutsch/Englisch).
 //
-// Anders als die Schwester-Werkzeuge (dictconsistency, sg-predict) ist dieses
+// Anders als die Schwester-Werkzeuge (dictconsistency, sgpredict) ist dieses
 // hier zweisprachig; die aus ihnen übernommenen Bausteine bringen deutsche
 // Festtexte mit, die beim Einbau durch `t.*` ersetzt wurden.
 //
