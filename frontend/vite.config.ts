@@ -1,4 +1,5 @@
 import { defineConfig } from 'vite'
+import pkg from './package.json' with { type: 'json' }
 import react from '@vitejs/plugin-react'
 import type { ServerResponse } from 'node:http'
 
@@ -7,6 +8,8 @@ import type { ServerResponse } from 'node:http'
 // base: '/wbgraph/' passte zu keinem Deployment und machte relative fetch()-
 // Aufrufe vom Zufall abhängig.
 export default defineConfig({
+  // Versionsnummer aus package.json (einzige Quelle), s. pdl-lib-design/KONVENTIONEN.md §2
+  define: { __APP_VERSION__: JSON.stringify(pkg.version) },
   plugins: [react()],
   server: {
     proxy: {
