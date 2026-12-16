@@ -184,3 +184,9 @@ Beim Deployment sind noch anzupassen:
   noch auf Reflex-Ports.)
 - `pdl-deployment/conf/Caddyfile` bleibt **unverändert**: Der veröffentlichte
   Port 8085 ändert sich nicht.
+
+## Lizenz
+
+Quellcode und Dokumentation: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/),
+© 2026 Wolfgang Huang, Bayerische Akademie der Wissenschaften.
+Ausnahmen (Daten, Logo, Fremdkomponenten) stehen in [`LICENSE`](LICENSE).
