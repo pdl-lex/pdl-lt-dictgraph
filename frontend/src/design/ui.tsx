@@ -1,4 +1,4 @@
-// Bausteine nach dem Design-Handoff (pdl-lt-design/design_handoff_tools).
+// Bausteine nach dem Design-Handoff (pdl-lib-design/design_handoff_tools).
 //
 // Alle Farben kommen aus --lt-*; fest verdrahtete Hexwerte sind hier ein
 // Fehler. Die Ausnahme ist der Graph selbst — siehe graph/graphThemes.ts.
