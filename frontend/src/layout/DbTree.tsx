@@ -9,7 +9,7 @@ import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties }
 import { ApiError, api } from '../api/client';
 import type { ArticleSummary, DbSelection, ResourceSummary, SearchHit } from '../api/types';
 import { formatNumber } from '../config/i18n';
-import { Icon } from '../design/icons';
+import { Icon } from '@pdl-lex/design';
 import { Callout, MonoBadge, inputStyle } from '../design/ui';
 import { useWorkbench } from '../state/workbench';
 

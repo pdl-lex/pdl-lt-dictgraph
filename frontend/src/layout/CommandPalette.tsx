@@ -1,8 +1,8 @@
 // Befehlspalette (Handoff §6): 580 px, mittig oben, voll tastaturbedienbar.
 
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { Icon, type IconName } from '../design/icons';
-import { Kbd, kc } from '../design/widgets';
+import { Icon, kc, type IconName } from '@pdl-lex/design';
+import { Kbd } from '../design/widgets';
 import { useWorkbench } from '../state/workbench';
 
 interface Command {

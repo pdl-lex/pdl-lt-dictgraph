@@ -7,7 +7,7 @@ import {
   useEffect, useRef, useState,
   type CSSProperties, type ReactNode,
 } from 'react';
-import { Icon, type IconName } from './icons';
+import { Icon, type IconName } from '@pdl-lex/design';
 import { Kbd } from './widgets';
 
 // ── Flächen ─────────────────────────────────────────────────────────────────

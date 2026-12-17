@@ -2,9 +2,9 @@
 // Konfigurator 380, Statuszeile 32 — in drei umschaltbaren Anordnungen.
 
 import { useEffect, useState, type CSSProperties } from 'react';
-import './styles/tokens.css';
+import '@pdl-lex/design/tokens.css';
 import './styles/app.css';
-import { useIsMobile } from './design/useIsMobile';
+import { useIsMobile } from '@pdl-lex/design';
 import { CommandPalette } from './layout/CommandPalette';
 import { ConfigPane } from './layout/ConfigPane';
 import { DataDialog } from './layout/DataDialog';

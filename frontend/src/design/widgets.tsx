@@ -122,5 +122,3 @@ export function Kbd({ children }: { children: React.ReactNode }) {
   return <span style={kbdStyle}>{children}</span>
 }
 
-export const IS_MAC = typeof navigator !== 'undefined' && /mac/i.test(navigator.platform || navigator.userAgent || '')
-export function kc(key: string) { return IS_MAC ? `⌘${key}` : `Strg+${key}` }

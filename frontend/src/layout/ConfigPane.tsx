@@ -8,7 +8,7 @@ import {
   Callout, Checkbox, Eyebrow, Field, GhostButton, MonoBadge, PrimaryButton,
   RangeSlider, SectionFold, Select, Toggle,
 } from '../design/ui';
-import { kc } from '../design/widgets';
+import { kc } from '@pdl-lex/design';
 import { useWorkbench, type LayoutMode } from '../state/workbench';
 
 const RELATION_LABEL: Record<RelationType, 'relationCompound' | 'relationDerivative' | 'relationFamily' | 'relationEtymology'> = {

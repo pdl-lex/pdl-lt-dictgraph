@@ -1,9 +1,9 @@
 // Kopfzeile, 44 px (Handoff §1): Logo, Brotkrume, Befehlspalette,
 // Anordnungsschalter, Sprache, Hell/Dunkel.
 
-import { Icon, Logo } from '../design/icons';
+import { Icon, Logo, kc } from '@pdl-lex/design';
 import { IconButton } from '../design/ui';
-import { Kbd, kc } from '../design/widgets';
+import { Kbd } from '../design/widgets';
 import { useWorkbench, type LayoutMode } from '../state/workbench';
 import type { UILanguage } from '../config/i18n';
 

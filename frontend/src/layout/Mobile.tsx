@@ -6,7 +6,7 @@
 import { useState } from 'react';
 import { formatNumber } from '../config/i18n';
 import type { UILanguage } from '../config/i18n';
-import { Icon, Logo } from '../design/icons';
+import { Icon, Logo } from '@pdl-lex/design';
 import {
   Callout, Card, GhostButton, IconButton, MonoBadge, PrimaryButton, SectionFold, Toggle,
 } from '../design/ui';

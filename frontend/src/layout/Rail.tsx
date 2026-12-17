@@ -1,7 +1,7 @@
 // Modul-Leiste, 56 px eingeklappt / 248 px angeheftet (Handoff §2).
 
 import { useState } from 'react';
-import { Icon, type IconName } from '../design/icons';
+import { Icon, type IconName } from '@pdl-lex/design';
 import { IconButton } from '../design/ui';
 import { useWorkbench, type ModuleId } from '../state/workbench';
 

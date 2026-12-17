@@ -6,7 +6,8 @@ import { useEffect, useState } from 'react';
 import { api } from '../api/client';
 import type { IndexStatus } from '../api/types';
 import { formatNumber } from '../config/i18n';
-import { Kbd, kc } from '../design/widgets';
+import { Kbd } from '../design/widgets';
+import { kc } from '@pdl-lex/design';
 import { useWorkbench } from '../state/workbench';
 
 function Dot({ tone }: { tone: 'ok' | 'warn' | 'off' }) {
