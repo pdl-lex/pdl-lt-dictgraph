@@ -1,7 +1,6 @@
-// Modul-Leiste, 56 px eingeklappt / 248 px angeheftet (Handoff §2).
+// Modul-Leiste, 248 px angeheftet (Standard) / 56 px gelöst, KONVENTIONEN §13.
 
-import { useState } from 'react';
-import { Icon, type IconName } from '@pdl-lex/design';
+import { Icon, PinnablePanel, type IconName } from '@pdl-lex/design';
 import { IconButton } from '../design/ui';
 import { useWorkbench, type ModuleId } from '../state/workbench';
 
@@ -20,35 +19,18 @@ const ENTRIES: Entry[] = [
 
 export function Rail() {
   const { t, activeModule, setActiveModule, railPinned, toggleRail, setDataDialogOpen, meta } = useWorkbench();
-  const [hovered, setHovered] = useState(false);
-  const expanded = railPinned || hovered;
-
   const pick = (entry: Entry) => {
     if (entry.kind === 'action') setDataDialogOpen(true);
     else setActiveModule(entry.id);
-    setHovered(false);
   };
 
   return (
-    <nav
-      onMouseEnter={() => setHovered(true)}
-      onMouseLeave={() => setHovered(false)}
-      style={{
-        gridArea: 'rail', position: 'relative',
-        background: 'var(--lt-bg-0)', borderRight: '1px solid var(--lt-line-1)',
-        display: 'flex', flexDirection: 'column',
-      }}
+    <PinnablePanel
+      as="nav" gridArea="rail" side="left" pinned={railPinned} size={248} collapsedSize={56}
+      style={{ background: 'var(--lt-bg-0)' }}
+      innerStyle={{ padding: 8, gap: 4 }}
     >
-      <div style={{
-        position: expanded && !railPinned ? 'absolute' : 'static',
-        top: 0, left: 0, zIndex: 60,
-        width: expanded ? 248 : 56, height: '100%',
-        background: 'var(--lt-bg-0)',
-        boxShadow: expanded && !railPinned ? 'var(--lt-shadow-pop)' : undefined,
-        borderRight: expanded && !railPinned ? '1px solid var(--lt-line-1)' : undefined,
-        display: 'flex', flexDirection: 'column', padding: 8, gap: 4,
-        transition: 'width .18s ease',
-      }}>
+      {(expanded) => (<>
         {expanded && (
           <div style={{
             display: 'flex', alignItems: 'center', gap: 6, padding: '2px 4px 8px',
@@ -86,7 +68,7 @@ export function Rail() {
             </button>
           );
         })}
-      </div>
-    </nav>
+      </>)}
+    </PinnablePanel>
   );
 }

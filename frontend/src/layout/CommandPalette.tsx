@@ -16,7 +16,7 @@ interface Command {
 export function CommandPalette({ onClose }: { onClose: () => void }) {
   const {
     t, meta, setDataDialogOpen, setActiveModule, setLayout, toggleTheme,
-    setLanguage, language, buildGraph, dataset, reset, toggleRail,
+    setLanguage, language, buildGraph, dataset, reset, toggleRail, togglePane,
   } = useWorkbench();
   const [query, setQuery] = useState('');
   const [cursor, setCursor] = useState(0);
@@ -44,13 +44,14 @@ export function CommandPalette({ onClose }: { onClose: () => void }) {
       { group: t.layout, label: t.layoutRight, icon: 'panelR', run: act(() => setLayout('right')) },
       { group: t.layout, label: t.layoutTop, icon: 'panelT', run: act(() => setLayout('bottom')) },
       { group: t.layout, label: t.pinNavigation, icon: 'pin', run: act(toggleRail) },
+      { group: t.layout, label: t.pinParameters, icon: 'pin', run: act(togglePane) },
       { group: t.theme, label: `${t.themeLight} / ${t.themeDark}`, icon: 'sun', run: act(toggleTheme) },
       { group: t.language, label: language === 'de' ? 'English' : 'Deutsch', icon: 'settings', run: act(() => setLanguage(language === 'de' ? 'en' : 'de')) },
       { group: t.navStart, label: t.reset, icon: 'refresh', run: act(reset) },
     );
     return list;
   }, [t, meta, dataset, language, onClose, setDataDialogOpen, setActiveModule,
-      setLayout, toggleTheme, setLanguage, buildGraph, reset, toggleRail]);
+      setLayout, toggleTheme, setLanguage, buildGraph, reset, toggleRail, togglePane]);
 
   const visible = useMemo(() => {
     const q = query.trim().toLowerCase();

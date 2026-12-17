@@ -4,6 +4,7 @@ import {
   createContext, useCallback, useContext, useEffect, useMemo, useState,
   type ReactNode,
 } from 'react';
+import { usePinned } from '@pdl-lex/design';
 import { ApiError, api } from '../api/client';
 import type { Dataset, GraphMeta, Limits, RelationType } from '../api/types';
 import { getTranslation, type Translations, type UILanguage } from '../config/i18n';
@@ -41,6 +42,8 @@ interface WorkbenchValue {
   setLayout: (l: LayoutMode) => void;
   railPinned: boolean;
   toggleRail: () => void;
+  panePinned: boolean;
+  togglePane: () => void;
   activeModule: ModuleId;
   setActiveModule: (m: ModuleId) => void;
   dataDialogOpen: boolean;
@@ -91,7 +94,8 @@ export function WorkbenchProvider({ children }: { children: ReactNode }) {
     () => readStored('lt.theme', ['light', 'dark'] as const, 'light'));
   const [layout, setLayoutState] = useState<LayoutMode>(
     () => readStored('lt.layout', ['left', 'right', 'bottom'] as const, 'left'));
-  const [railPinned, setRailPinned] = useState(false);
+  const [railPinned, toggleRail] = usePinned('lt.railPinned');
+  const [panePinned, togglePane] = usePinned('lt.panePinned');
   const [activeModule, setActiveModule] = useState<ModuleId>('intro');
   const [dataDialogOpen, setDataDialogOpen] = useState(false);
 
@@ -220,7 +224,7 @@ export function WorkbenchProvider({ children }: { children: ReactNode }) {
     language, setLanguage: setLanguageState, t,
     theme, toggleTheme: () => setTheme((v) => (v === 'light' ? 'dark' : 'light')),
     layout, setLayout: setLayoutState,
-    railPinned, toggleRail: () => setRailPinned((v) => !v),
+    railPinned, toggleRail, panePinned, togglePane,
     activeModule, setActiveModule,
     dataDialogOpen, setDataDialogOpen,
 

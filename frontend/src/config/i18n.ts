@@ -24,6 +24,8 @@ export interface Translations {
   layoutRight: string;
   layoutTop: string;
   pinNavigation: string;
+  pinParameters: string;
+  parameters: string;
   navigation: string;
   commands: string;
   commandPlaceholder: string;
@@ -165,6 +167,8 @@ const de: Translations = {
   layoutRight: 'Konfiguration rechts',
   layoutTop: 'Konfiguration oben',
   pinNavigation: 'Navigation anheften',
+  pinParameters: 'Parameter anheften',
+  parameters: 'Parameter',
   navigation: 'Navigation',
   commands: 'Befehle',
   commandPlaceholder: 'Befehl, Modul, Datenquelle …',
@@ -304,6 +308,8 @@ const en: Translations = {
   layoutRight: 'Configuration right',
   layoutTop: 'Configuration on top',
   pinNavigation: 'Pin navigation',
+  pinParameters: 'Pin parameters',
+  parameters: 'Parameters',
   navigation: 'Navigation',
   commands: 'Commands',
   commandPlaceholder: 'Command, module, data source …',

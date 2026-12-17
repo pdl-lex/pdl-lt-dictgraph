@@ -6,8 +6,6 @@ import { useEffect, useState } from 'react';
 import { api } from '../api/client';
 import type { IndexStatus } from '../api/types';
 import { formatNumber } from '../config/i18n';
-import { Kbd } from '../design/widgets';
-import { kc } from '@pdl-lex/design';
 import { useWorkbench } from '../state/workbench';
 
 function Dot({ tone }: { tone: 'ok' | 'warn' | 'off' }) {
@@ -94,9 +92,6 @@ export function StatusBar() {
       )}
 
       <span style={{ flex: 1 }} />
-      <span style={{ padding: '0 12px', display: 'flex', alignItems: 'center', gap: 6 }}>
-        <Kbd>{kc('K')}</Kbd> {t.commands}
-      </span>
       <span style={{ padding: '0 10px', color: 'var(--lt-fg-4)', borderLeft: '1px solid var(--lt-line-1)' }}>v{__APP_VERSION__}</span>
     </footer>
   );

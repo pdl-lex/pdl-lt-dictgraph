@@ -1,14 +1,14 @@
 // Konfigurator, 380 px (Handoff §3): Modulkopf, aufklappbare Sektionen,
-// Aktionszeile unten.
+// Aktionszeile unten. Anheftbar wie die Rail (KONVENTIONEN §13).
 
 import { getTheme, graphThemes } from '../graph/graphThemes';
 import { RELATION_TYPES, type GraphThemeName, type LayoutType, type RelationType } from '../graph/types';
 import { formatNumber } from '../config/i18n';
 import {
-  Callout, Checkbox, Eyebrow, Field, GhostButton, MonoBadge, PrimaryButton,
+  Callout, Checkbox, Eyebrow, Field, GhostButton, IconButton, MonoBadge, PrimaryButton,
   RangeSlider, SectionFold, Select, Toggle,
 } from '../design/ui';
-import { kc } from '@pdl-lex/design';
+import { PinnablePanel, kc } from '@pdl-lex/design';
 import { useWorkbench, type LayoutMode } from '../state/workbench';
 
 const RELATION_LABEL: Record<RelationType, 'relationCompound' | 'relationDerivative' | 'relationFamily' | 'relationEtymology'> = {
@@ -22,7 +22,7 @@ export function ConfigPane({ layout }: { layout: LayoutMode }) {
   const {
     t, language, meta, dataset, graph, filtered, display, busy, error,
     toggleRelation, setMinDegree, setShowLabels, setShowEdgeLabels,
-    setGraphTheme, setGraphLayout, buildGraph, setDataDialogOpen, reset,
+    setGraphTheme, setGraphLayout, buildGraph, setDataDialogOpen, reset, panePinned, togglePane,
   } = useWorkbench();
 
   const n = (value: number) => formatNumber(value, language);
@@ -36,17 +36,16 @@ export function ConfigPane({ layout }: { layout: LayoutMode }) {
   ]));
 
   return (
-    <aside
-      className="cfg-scroll"
-      style={{
-        gridArea: 'cfg', background: 'var(--lt-bg-2)',
-        borderRight: layout === 'left' ? '1px solid var(--lt-line-1)' : undefined,
-        borderLeft: layout === 'right' ? '1px solid var(--lt-line-1)' : undefined,
-        borderBottom: layout === 'bottom' ? '1px solid var(--lt-line-1)' : undefined,
-        display: 'flex', flexDirection: 'column', minHeight: 0, overflow: 'hidden',
-      }}
+    <PinnablePanel
+      gridArea="cfg" side={layout} pinned={panePinned}
+      size={layout === 'bottom' ? 340 : 380} collapsedSize={40} collapsedLabel={t.parameters}
+      style={{ background: 'var(--lt-bg-2)' }}
     >
-      <div style={{ padding: '12px 14px', background: 'var(--lt-bg-2)', flexShrink: 0 }}>
+      {() => (<>
+      <div style={{ padding: '12px 14px', background: 'var(--lt-bg-2)', flexShrink: 0, position: 'relative' }}>
+        <span style={{ position: 'absolute', top: 10, right: 10 }}>
+          <IconButton name="pin" size={22} active={panePinned} title={t.pinParameters} onClick={togglePane} />
+        </span>
         <Eyebrow>{t.toolSuite}</Eyebrow>
         <h2 style={{ margin: '4px 0 0', fontSize: 16, fontWeight: 600, display: 'flex', alignItems: 'center', gap: 8 }}>
           {t.appTitle}
@@ -144,6 +143,7 @@ export function ConfigPane({ layout }: { layout: LayoutMode }) {
           {t.reset}
         </GhostButton>
       </div>
-    </aside>
+      </>)}
+    </PinnablePanel>
   );
 }

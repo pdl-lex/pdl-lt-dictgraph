@@ -16,10 +16,11 @@ import { ResultsPane } from './layout/ResultsPane';
 import { StatusBar } from './layout/StatusBar';
 import { WorkbenchProvider, useWorkbench, type LayoutMode } from './state/workbench';
 
-function gridFor(layout: LayoutMode, railWidth: number): CSSProperties {
+function gridFor(layout: LayoutMode, railWidth: number, cfgSize: number | null): CSSProperties {
+  const cfgW = cfgSize == null ? '380px' : `${cfgSize}px`;
   if (layout === 'right') {
     return {
-      gridTemplateColumns: `${railWidth}px 1fr 380px`,
+      gridTemplateColumns: `${railWidth}px 1fr ${cfgW}`,
       gridTemplateRows: '44px 1fr 32px',
       gridTemplateAreas: '"head head head" "rail main cfg" "stat stat stat"',
     };
@@ -27,12 +28,12 @@ function gridFor(layout: LayoutMode, railWidth: number): CSSProperties {
   if (layout === 'bottom') {
     return {
       gridTemplateColumns: `${railWidth}px 1fr`,
-      gridTemplateRows: '44px minmax(280px, 42%) 1fr 32px',
+      gridTemplateRows: `44px ${cfgSize == null ? 'minmax(280px, 42%)' : `${cfgSize}px`} 1fr 32px`,
       gridTemplateAreas: '"head head" "rail cfg" "rail main" "stat stat"',
     };
   }
   return {
-    gridTemplateColumns: `${railWidth}px 380px 1fr`,
+    gridTemplateColumns: `${railWidth}px ${cfgW} 1fr`,
     gridTemplateRows: '44px 1fr 32px',
     gridTemplateAreas: '"head head head" "rail cfg main" "stat stat stat"',
   };
@@ -40,7 +41,7 @@ function gridFor(layout: LayoutMode, railWidth: number): CSSProperties {
 
 function Workbench() {
   const {
-    layout, railPinned, activeModule, dataDialogOpen, buildGraph, dataset, meta,
+    layout, railPinned, panePinned, activeModule, dataDialogOpen, buildGraph, dataset, meta,
   } = useWorkbench();
   const [paletteOpen, setPaletteOpen] = useState(false);
   const isMobile = useIsMobile();
@@ -73,7 +74,7 @@ function Workbench() {
       width: '100%', height: '100%', display: 'grid',
       color: 'var(--lt-fg-1)', background: 'var(--lt-bg-1)',
       transition: 'grid-template-columns .18s ease',
-      ...gridFor(layout, railPinned ? 248 : 56),
+      ...gridFor(layout, railPinned ? 248 : 56, panePinned ? null : 40),
     }}>
       <Header onOpenPalette={() => setPaletteOpen(true)} />
       <Rail />
